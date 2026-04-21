@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Yusra 💖</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Pacifico&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+
+            /* IMPORTANT: make sure file name matches exactly */
+            background: url('./roses_bg.jpg') no-repeat center center;
+            background-size: cover;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        /* DARKER overlay for readability */
+        .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.25); /* darker overlay */
+            backdrop-filter: blur(3px);
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+
+            background: rgba(255, 255, 255, 0.15);
+            padding: 50px 70px;
+            border-radius: 25px;
+
+            backdrop-filter: blur(12px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 3rem;
+            color: #ffffff;
+
+            /* makes text readable */
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            color: #ffe4ec;
+
+            text-shadow: 1px 1px 8px rgba(0,0,0,0.5);
+
+            margin-bottom: 30px;
+            font-weight: 400;
+        }
+
+        button {
+            padding: 14px 35px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 30px;
+
+            background: linear-gradient(135deg, #ff4d88, #ff85a2);
+            color: white;
+
+            cursor: pointer;
+            transition: 0.3s ease;
+
+            box-shadow: 0 6px 20px rgba(255, 105, 180, 0.5);
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(255, 105, 180, 0.8);
+        }
+
+        /* floating hearts */
+        .heart {
+            position: absolute;
+            font-size: 18px;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-250px);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+    <h1>Welcome Yusra Ahmed 💖</h1>
+    <h2>The Beautiful Friend I GOT ✨</h2>
+
+    <button onclick="proceed()">Kindly Proceed 🌸</button>
+</div>
+
+<script>
+    function proceed() {
+        window.location.href = "second.html"; // 🔥 this is the fix
+    }
+
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "💖";
+
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.bottom = "0px";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 6000);
+    }
+
+    setInterval(createHeart, 400);
+</script>
+
+</body>
+</html>
