@@ -22,15 +22,20 @@ font-family:'Poppins',sans-serif;
 
 body{
 
-height:100vh;
-overflow:hidden;
+min-height:100vh;
+
+overflow-x:hidden;
+overflow-y:auto;
+
 position:relative;
 
 background:url("roses_bg.jpg") center center/cover no-repeat;
 
 display:flex;
-align-items:center;
+align-items:flex-start;
 justify-content:center;
+
+padding:40px 15px;
 
 }
 
@@ -167,13 +172,13 @@ rotate(720deg);
 
 .container{
 
-position:relative;
-
-width:800px;
-
-max-width:92%;
+width:min(800px,95vw);
 
 padding:55px;
+
+position:relative;
+
+z-index:5;
 
 border-radius:35px;
 
@@ -184,10 +189,7 @@ backdrop-filter:blur(18px);
 border:1px solid rgba(255,255,255,.25);
 
 box-shadow:
-
 0 15px 45px rgba(0,0,0,.45);
-
-z-index:5;
 
 text-align:center;
 
@@ -397,6 +399,159 @@ letter-spacing:2px;
 font-size:14px;
 
 opacity:.85;
+
+}
+
+/* =====================================
+            MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width:768px){
+
+body{
+
+padding:25px 12px;
+
+}
+
+.container{
+
+width:100%;
+
+padding:28px 18px;
+
+border-radius:24px;
+
+}
+
+.small{
+
+font-size:13px;
+
+letter-spacing:1px;
+
+}
+
+h1{
+
+font-size:32px;
+
+line-height:1.35;
+
+margin-bottom:22px;
+
+}
+
+.chapterTitle{
+
+font-size:24px;
+
+margin-bottom:18px;
+
+}
+
+.chapterText{
+
+font-size:18px;
+
+line-height:1.8;
+
+min-height:auto;
+
+}
+
+.progress{
+
+gap:12px;
+
+margin-top:20px;
+
+}
+
+.dot{
+
+width:13px;
+height:13px;
+
+}
+
+button{
+
+width:100%;
+
+padding:15px;
+
+font-size:16px;
+
+margin-top:30px;
+
+}
+
+.footer{
+
+position:relative;
+
+bottom:auto;
+
+margin-top:30px;
+
+font-size:13px;
+
+letter-spacing:1px;
+
+line-height:1.6;
+
+}
+
+}
+
+@media (max-width:480px){
+
+.container{
+
+padding:22px 15px;
+
+}
+
+h1{
+
+font-size:27px;
+
+}
+
+.chapterTitle{
+
+font-size:20px;
+
+}
+
+.chapterText{
+
+font-size:16px;
+
+line-height:1.7;
+
+}
+
+.small{
+
+font-size:12px;
+
+}
+
+button{
+
+font-size:15px;
+
+padding:14px;
+
+}
+
+.footer{
+
+font-size:12px;
+
+}
 
 }
 
@@ -650,13 +805,33 @@ btn.onclick=function(){
 
 }
 
+document.querySelector(".container").addEventListener("click", function () {
+
+    if (current < chapters.length - 1) {
+
+        current++;
+        showChapter(current);
+
+    }
+
+    else if (!btn.classList.contains("show")) {
+
+        btn.classList.add("show");
+        clearInterval(slideshow);
+
+    }
+
+});
+
 /* ===========================================
         CREATE STARS
 =========================================== */
 
 const stars=document.getElementById("stars");
 
-for(let i=0;i<120;i++){
+const starCount = window.innerWidth < 768 ? 45 : 120;
+
+for(let i=0;i<starCount;i++){
 
     const star=document.createElement("div");
 
@@ -704,7 +879,7 @@ function createHeart(){
 
 }
 
-setInterval(createHeart,700);
+setInterval(createHeart, window.innerWidth < 768 ? 1200 : 700);
 
 /* ===========================================
         FALLING PETALS
@@ -734,13 +909,15 @@ function createPetal(){
 
 }
 
-setInterval(createPetal,900);
+setInterval(createPetal, window.innerWidth < 768 ? 1500 : 900);
 
 /* ===========================================
         HEART BURST ON CLICK
 =========================================== */
 
-document.addEventListener("click",function(e){
+if(window.innerWidth > 768){
+
+document.addEventListener("mousemove",function(e){
 
     for(let i=0;i<10;i++){
 
@@ -784,6 +961,7 @@ document.addEventListener("click",function(e){
 
 });
 
+}
 /* ===========================================
         MOUSE SPARKLES
 =========================================== */
