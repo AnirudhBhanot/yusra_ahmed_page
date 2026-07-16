@@ -1,112 +1,896 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <title>For Yusra 💖</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&family=Pacifico&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Poppins', sans-serif;
-        }
+<title>30 Things I Appreciate About You ❤️</title>
 
-        body {
-            height: 100vh;
-            background: url('./roses_bg.jpg') no-repeat center center/cover;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-        }
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap"
+rel="stylesheet">
 
-        .overlay {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            background: rgba(0,0,0,0.3);
-            backdrop-filter: blur(4px);
-        }
+<style>
 
-        .slider-container {
-            position: relative;
-            width: 80%;
-            max-width: 900px;
-            height: 500px;
-            overflow: hidden;
-            border-radius: 25px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
-            z-index: 2;
-        }
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
 
-        /* VIDEO STYLE */
-        video {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            border-radius: 25px;
-        }
+body{
 
-        /* Cute title */
-        .title {
-            position: absolute;
-            top: 30px;
-            width: 100%;
-            text-align: center;
-            font-family: 'Pacifico', cursive;
-            font-size: 2rem;
-            color: white;
-            z-index: 3;
-            text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
-        }
+height:100vh;
+overflow:hidden;
 
-        /* hearts */
-        .heart {
-            position: absolute;
-            font-size: 18px;
-            animation: float 6s linear infinite;
-        }
+display:flex;
+justify-content:center;
+align-items:center;
 
-        @keyframes float {
-            0% { transform: translateY(0); opacity: 1; }
-            100% { transform: translateY(-250px); opacity: 0; }
-        }
-    </style>
+background:url("roses_bg.jpg") center center/cover no-repeat;
+
+position:relative;
+
+}
+
+/* ===========================
+      OVERLAY
+=========================== */
+
+.overlay{
+
+position:absolute;
+
+inset:0;
+
+background:rgba(0,0,0,.45);
+
+backdrop-filter:blur(5px);
+
+}
+
+/* ===========================
+      STARS
+=========================== */
+
+.stars{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+overflow:hidden;
+
+}
+
+.star{
+
+position:absolute;
+
+width:3px;
+height:3px;
+
+background:white;
+
+border-radius:50%;
+
+animation:twinkle 3s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.2;
+transform:scale(.5);
+
+}
+
+50%{
+
+opacity:1;
+transform:scale(1.8);
+
+}
+
+}
+
+/* ===========================
+      HEARTS
+=========================== */
+
+.heart{
+
+position:absolute;
+
+bottom:-40px;
+
+font-size:22px;
+
+animation:heartFloat linear forwards;
+
+}
+
+@keyframes heartFloat{
+
+from{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+to{
+
+transform:translateY(-120vh)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ===========================
+      PETALS
+=========================== */
+
+.petal{
+
+position:absolute;
+
+top:-30px;
+
+font-size:18px;
+
+animation:petalFall linear forwards;
+
+}
+
+@keyframes petalFall{
+
+from{
+
+transform:translateY(0)
+rotate(0deg);
+
+}
+
+to{
+
+transform:
+translateY(120vh)
+translateX(120px)
+rotate(720deg);
+
+}
+
+}
+
+/* ===========================
+      MAIN CARD
+=========================== */
+
+.container{
+
+position:relative;
+
+z-index:5;
+
+width:850px;
+
+max-width:92%;
+
+padding:50px;
+
+border-radius:35px;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.25);
+
+box-shadow:
+
+0 15px 45px rgba(0,0,0,.45);
+
+text-align:center;
+
+animation:fadeIn 1.5s ease;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.small{
+
+color:#ffd6e8;
+
+letter-spacing:3px;
+
+margin-bottom:12px;
+
+font-size:15px;
+
+}
+
+h1{
+
+font-family:'Pacifico',cursive;
+
+font-size:44px;
+
+color:white;
+
+margin-bottom:30px;
+
+text-shadow:0 0 18px rgba(255,255,255,.4);
+
+}
+
+/* ===========================
+      APPRECIATION CARD
+=========================== */
+
+.card{
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:25px;
+
+padding:45px;
+
+min-height:250px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+transition:.6s;
+
+}
+
+.number{
+
+font-size:18px;
+
+letter-spacing:3px;
+
+color:#ffc7dc;
+
+margin-bottom:20px;
+
+}
+
+.message{
+
+font-size:32px;
+
+line-height:1.6;
+
+font-weight:300;
+
+color:white;
+
+animation:fadeMessage .8s;
+
+}
+
+@keyframes fadeMessage{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+      PROGRESS BAR
+=========================== */
+
+.progress{
+
+margin-top:35px;
+
+width:100%;
+
+height:10px;
+
+background:rgba(255,255,255,.15);
+
+border-radius:30px;
+
+overflow:hidden;
+
+}
+
+.bar{
+
+height:100%;
+
+width:3%;
+
+border-radius:30px;
+
+background:
+
+linear-gradient(
+90deg,
+#ff7eb3,
+#ff4d88);
+
+transition:.6s;
+
+}
+
+/* ===========================
+      BUTTON
+=========================== */
+
+button{
+
+margin-top:35px;
+
+padding:15px 40px;
+
+border:none;
+
+border-radius:40px;
+
+font-size:18px;
+
+font-weight:600;
+
+cursor:pointer;
+
+color:white;
+
+display:none;
+
+background:
+
+linear-gradient(
+45deg,
+#ff7eb3,
+#ff4d88,
+#ff9ab8);
+
+background-size:300%;
+
+animation:buttonGlow 5s infinite;
+
+}
+
+button.show{
+
+display:inline-block;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+@keyframes buttonGlow{
+
+from{
+
+background-position:left;
+
+}
+
+to{
+
+background-position:right;
+
+}
+
+}
+
+/* ===========================
+      FOOTER
+=========================== */
+
+.footer{
+
+position:absolute;
+
+bottom:25px;
+
+width:100%;
+
+text-align:center;
+
+color:white;
+
+font-size:14px;
+
+letter-spacing:2px;
+
+opacity:.85;
+
+}
+
+</style>
+
 </head>
 
 <body>
 
 <div class="overlay"></div>
 
-<div class="title">Some Beautiful Moments 💖</div>
+<div class="stars" id="stars"></div>
 
-<div class="slider-container">
-    <video controls autoplay>
-        <source src="yusra.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
+<div class="container">
+
+    <div class="small">
+        ✨ Every Friendship Has Something Special ✨
+    </div>
+
+    <h1>
+        30 Things I Appreciate About You ❤️
+    </h1>
+
+    <div class="card">
+
+        <div class="number" id="counter">
+            Appreciation 1 of 30
+        </div>
+
+        <div class="message" id="message">
+
+            ❤️ Your kindness.
+
+        </div>
+
+    </div>
+
+    <div class="progress">
+
+        <div class="bar" id="progressBar"></div>
+
+    </div>
+
+    <button id="nextBtn">
+
+        Next Appreciation ❤️
+
+    </button>
+
+    <button id="finishBtn">
+
+        🌸 One Last Surprise →
+
+    </button>
+
+</div>
+
+<div class="footer">
+
+    Thank you for making these three months
+    full of smiles, comfort and beautiful memories.
+
 </div>
 
 <script>
-    // floating hearts
-    function createHeart() {
-        const heart = document.createElement("div");
-        heart.classList.add("heart");
-        heart.innerHTML = "💖";
 
-        heart.style.left = Math.random() * 100 + "vw";
-        heart.style.bottom = "0px";
+/* =======================================
+        REFERENCES
+======================================= */
+
+const message =
+document.getElementById("message");
+
+const counter =
+document.getElementById("counter");
+
+const progressBar =
+document.getElementById("progressBar");
+
+const nextBtn =
+document.getElementById("nextBtn");
+
+const finishBtn =
+document.getElementById("finishBtn");
+
+/* =======================================
+        APPRECIATIONS
+======================================= */
+
+const appreciations = [
+
+"❤️ Your kindness.",
+
+"🌸 Your patience.",
+
+"😊 Your smile.",
+
+"✨ Your caring heart.",
+
+"🐾 Your love for animals.",
+
+"🌼 The comfort you bring.",
+
+"🌙 The way you listen.",
+
+"☀️ Your positivity.",
+
+"💖 Your honesty.",
+
+"🌺 Your maturity.",
+
+"🦋 Your beautiful soul.",
+
+"🌷 Your respect for everyone.",
+
+"🌹 Your gentle nature.",
+
+"⭐ Your encouragement.",
+
+"💫 Your confidence.",
+
+"🌈 Your laugh.",
+
+"🌸 The peace you bring.",
+
+"❤️ Your beautiful eyes.",
+
+"😊 Your adorable expressions.",
+
+"🌼 The way you brighten my day.",
+
+"✨ Your thoughtful words.",
+
+"🌙 The random conversations we have.",
+
+"☕ Being my favourite notification.",
+
+"📱 Every message from you.",
+
+"💝 The memories we've already made.",
+
+"🌺 The trust you've shown me.",
+
+"🌷 Simply talking to you.",
+
+"🦋 Your uniqueness.",
+
+"❤️ Simply being yourself.",
+
+"🌸 Thank you for being YOU."
+
+];
+
+let current = 0;
+
+/* Show first appreciation */
+
+nextBtn.style.display = "inline-block";
+
+/* =======================================
+        NEXT APPRECIATION
+======================================= */
+
+function updateCard(){
+
+    message.style.opacity="0";
+    message.style.transform="translateY(20px)";
+
+    setTimeout(()=>{
+
+        message.innerHTML=appreciations[current];
+
+        counter.innerHTML=
+        `Appreciation ${current+1} of 30`;
+
+        progressBar.style.width=
+        ((current+1)/30*100)+"%";
+
+        message.style.opacity="1";
+        message.style.transform="translateY(0px)";
+
+    },350);
+
+}
+
+nextBtn.onclick=function(){
+
+    if(current<29){
+
+        current++;
+
+        updateCard();
+
+    }
+
+    if(current==29){
+
+        nextBtn.style.display="none";
+
+        setTimeout(()=>{
+
+            finishBtn.classList.add("show");
+
+        },600);
+
+    }
+
+}
+
+/* =======================================
+        FINAL BUTTON
+======================================= */
+
+finishBtn.onclick=function(){
+
+    document.body.style.transition="1.5s";
+
+    document.body.style.opacity="0";
+
+    document.body.style.filter="blur(10px)";
+
+    setTimeout(function(){
+
+        window.location.href="fourth.html";
+
+    },1500);
+
+}
+
+/* =======================================
+        CREATE STARS
+======================================= */
+
+const stars=document.getElementById("stars");
+
+for(let i=0;i<140;i++){
+
+    const star=document.createElement("div");
+
+    star.className="star";
+
+    star.style.left=Math.random()*100+"vw";
+
+    star.style.top=Math.random()*100+"vh";
+
+    star.style.opacity=Math.random();
+
+    star.style.animationDelay=Math.random()*5+"s";
+
+    stars.appendChild(star);
+
+}
+
+/* =======================================
+        FLOATING HEARTS
+======================================= */
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+
+    const emojis=["❤️","💖","💕","💗","💞"];
+
+    heart.innerHTML=
+    emojis[Math.floor(Math.random()*emojis.length)];
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.animationDuration=
+    (6+Math.random()*5)+"s";
+
+    heart.style.fontSize=
+    (18+Math.random()*18)+"px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+
+        heart.remove();
+
+    },11000);
+
+}
+
+setInterval(createHeart,700);
+
+/* =======================================
+        FALLING PETALS
+======================================= */
+
+function createPetal(){
+
+    const petal=document.createElement("div");
+
+    petal.className="petal";
+
+    petal.innerHTML="🌸";
+
+    petal.style.left=Math.random()*100+"vw";
+
+    petal.style.animationDuration=
+    (8+Math.random()*6)+"s";
+
+    petal.style.fontSize=
+    (16+Math.random()*14)+"px";
+
+    document.body.appendChild(petal);
+
+    setTimeout(()=>{
+
+        petal.remove();
+
+    },13000);
+
+}
+
+setInterval(createPetal,900);
+
+/* =======================================
+        HEART BURST
+======================================= */
+
+document.addEventListener("click",function(e){
+
+    for(let i=0;i<10;i++){
+
+        const heart=document.createElement("div");
+
+        heart.innerHTML="💖";
+
+        heart.style.position="absolute";
+
+        heart.style.left=e.pageX+"px";
+
+        heart.style.top=e.pageY+"px";
+
+        heart.style.pointerEvents="none";
+
+        heart.style.transition="1s";
+
+        heart.style.fontSize="20px";
 
         document.body.appendChild(heart);
 
-        setTimeout(() => heart.remove(), 6000);
+        const x=(Math.random()-0.5)*220;
+        const y=(Math.random()-0.5)*220;
+
+        setTimeout(()=>{
+
+            heart.style.transform=
+            `translate(${x}px,${y}px) scale(0)`;
+
+            heart.style.opacity=0;
+
+        },20);
+
+        setTimeout(()=>{
+
+            heart.remove();
+
+        },1000);
+
     }
 
-    setInterval(createHeart, 400);
+});
+
+/* =======================================
+        MOUSE SPARKLES
+======================================= */
+
+document.addEventListener("mousemove",function(e){
+
+    if(Math.random()>0.95){
+
+        const spark=document.createElement("div");
+
+        spark.innerHTML="✨";
+
+        spark.style.position="absolute";
+
+        spark.style.left=e.pageX+"px";
+
+        spark.style.top=e.pageY+"px";
+
+        spark.style.pointerEvents="none";
+
+        spark.style.transition="1.2s";
+
+        spark.style.fontSize="16px";
+
+        document.body.appendChild(spark);
+
+        setTimeout(()=>{
+
+            spark.style.transform="translateY(-40px)";
+            spark.style.opacity=0;
+
+        },20);
+
+        setTimeout(()=>{
+
+            spark.remove();
+
+        },1200);
+
+    }
+
+});
+
+/* =======================================
+        KEYBOARD SUPPORT
+======================================= */
+
+document.addEventListener("keydown",function(e){
+
+    if(e.code==="Space" || e.code==="ArrowRight"){
+
+        e.preventDefault();
+
+        if(nextBtn.style.display!=="none"){
+
+            nextBtn.click();
+
+        }
+
+    }
+
+});
+
+/* =======================================
+        INITIAL STATE
+======================================= */
+
+updateCard();
+
 </script>
 
 </body>
+
 </html>

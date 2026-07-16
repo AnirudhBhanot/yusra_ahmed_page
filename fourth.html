@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Three Months ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+
+    background:url("roses_bg.jpg") center center/cover no-repeat;
+    background-attachment:fixed;
+
+    position:relative;
+
+    padding:60px 20px;
+
+}
+/* ===========================
+        DARK OVERLAY
+=========================== */
+
+.overlay{
+
+position:absolute;
+inset:0;
+
+background:rgba(0,0,0,.55);
+
+backdrop-filter:blur(6px);
+
+}
+
+/* ===========================
+          STARS
+=========================== */
+
+.stars{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+overflow:hidden;
+
+}
+
+.star{
+
+position:absolute;
+
+width:3px;
+height:3px;
+
+background:white;
+
+border-radius:50%;
+
+animation:twinkle 3s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.25;
+transform:scale(.5);
+
+}
+
+50%{
+
+opacity:1;
+transform:scale(2);
+
+}
+
+}
+
+/* ===========================
+      SHOOTING STAR
+=========================== */
+
+.shooting{
+
+position:absolute;
+
+width:120px;
+height:2px;
+
+background:
+linear-gradient(
+90deg,
+white,
+transparent);
+
+transform:rotate(-35deg);
+
+opacity:.8;
+
+animation:shoot 4s linear infinite;
+
+}
+
+@keyframes shoot{
+
+0%{
+
+transform:
+translate(-300px,-300px)
+rotate(-35deg);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translate(1600px,900px)
+rotate(-35deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ===========================
+        HEARTS
+=========================== */
+
+.heart{
+
+position:absolute;
+
+bottom:-30px;
+
+font-size:22px;
+
+animation:heartFloat linear forwards;
+
+}
+
+@keyframes heartFloat{
+
+from{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+to{
+
+transform:
+translateY(-120vh)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ===========================
+        PETALS
+=========================== */
+
+.petal{
+
+position:absolute;
+
+top:-30px;
+
+font-size:18px;
+
+animation:petalFall linear forwards;
+
+}
+
+@keyframes petalFall{
+
+from{
+
+transform:
+translateY(0)
+rotate(0deg);
+
+}
+
+to{
+
+transform:
+translateY(120vh)
+translateX(120px)
+rotate(720deg);
+
+}
+
+}
+
+/* ===========================
+        MAIN CARD
+=========================== */
+
+.container{
+
+position:relative;
+
+z-index:5;
+
+width:900px;
+
+max-width:92%;
+
+padding:55px;
+
+border-radius:35px;
+
+background:rgba(255,255,255,.12);
+
+border:1px solid rgba(255,255,255,.18);
+
+backdrop-filter:blur(18px);
+
+box-shadow:
+
+0 15px 50px rgba(0,0,0,.45);
+
+text-align:center;
+
+animation:fadeIn 2s ease;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+        TITLE
+=========================== */
+
+.small{
+
+color:#ffd4e6;
+
+letter-spacing:4px;
+
+margin-bottom:12px;
+
+font-size:15px;
+
+}
+
+h1{
+
+font-family:'Pacifico',cursive;
+
+font-size:50px;
+
+color:white;
+
+margin-bottom:35px;
+
+text-shadow:0 0 20px rgba(255,255,255,.5);
+
+}
+
+/* ===========================
+      TYPEWRITER BOX
+=========================== */
+
+.typeBox{
+
+min-height:140px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:25px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.15);
+
+}
+
+#typing{
+
+font-size:30px;
+
+line-height:1.8;
+
+font-weight:300;
+
+color:white;
+
+text-align:center;
+
+}
+
+/* Cursor */
+
+.cursor{
+
+display:inline-block;
+
+width:3px;
+
+height:34px;
+
+background:white;
+
+margin-left:5px;
+
+animation:blink 1s infinite;
+
+}
+
+@keyframes blink{
+
+50%{
+
+opacity:0;
+
+}
+
+}
+
+/* ===========================
+        COUNTERS
+=========================== */
+
+.counterSection{
+
+display:flex;
+
+justify-content:space-around;
+
+margin-top:35px;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.counter{
+
+background:rgba(255,255,255,.08);
+
+padding:20px;
+
+border-radius:20px;
+
+width:180px;
+
+border:1px solid rgba(255,255,255,.15);
+
+}
+
+.counter h2{
+
+font-size:42px;
+
+color:#ffb3d1;
+
+margin-bottom:8px;
+
+}
+
+.counter p{
+
+color:white;
+
+font-size:15px;
+
+}
+
+/* ===========================
+        WISH CARD
+=========================== */
+
+.wishCard{
+
+margin-top:40px;
+
+padding:35px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:25px;
+
+border:1px solid rgba(255,255,255,.15);
+
+min-height:170px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+}
+
+#wishText{
+
+font-size:26px;
+
+color:white;
+
+line-height:1.8;
+
+animation:fadeWish .8s;
+
+text-align:center;
+
+}
+
+@keyframes fadeWish{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+        BUTTON
+=========================== */
+
+button{
+
+margin-top:40px;
+
+padding:16px 45px;
+
+font-size:18px;
+
+font-weight:600;
+
+border:none;
+
+border-radius:40px;
+
+cursor:pointer;
+
+display:none;
+
+color:white;
+
+background:
+
+linear-gradient(
+45deg,
+#ff7eb3,
+#ff4d88,
+#ff9ab8);
+
+background-size:300%;
+
+animation:glow 5s infinite;
+
+}
+
+button.show{
+
+display:inline-block;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+@keyframes glow{
+
+from{
+
+background-position:left;
+
+}
+
+to{
+
+background-position:right;
+
+}
+
+}
+
+/* ===========================
+        FOOTER
+=========================== */
+
+.footer{
+
+position:absolute;
+
+bottom:25px;
+
+width:100%;
+
+text-align:center;
+
+font-size:14px;
+
+color:white;
+
+opacity:.8;
+
+letter-spacing:2px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="stars" id="stars"></div>
+
+<div class="container">
+
+<div class="small">
+
+✨ One Last Surprise ✨
+
+</div>
+
+<h1>
+
+Happy Three Beautiful Months ❤️
+
+</h1>
+
+<div class="typeBox">
+
+<div id="typing"></div>
+
+</div>
+
+<div class="counterSection">
+
+<div class="counter">
+
+<h2 id="monthCounter">
+
+0
+
+</h2>
+
+<p>
+
+Beautiful Months
+
+</p>
+
+</div>
+
+<div class="counter">
+
+<h2 id="dayCounter">
+
+0
+
+</h2>
+
+<p>
+
+Wonderful Days
+
+</p>
+
+</div>
+
+<div class="counter">
+
+<h2>
+
+∞
+
+</h2>
+
+<p>
+
+Smiles Shared
+
+</p>
+
+</div>
+
+</div>
+
+<div class="wishCard">
+
+<div id="wishText">
+
+🌸
+
+May your smile always stay this beautiful.
+
+</div>
+
+</div>
+
+<button id="restartBtn">
+
+🌸 Restart Our Journey
+
+</button>
+
+</div>
+
+<div class="footer">
+
+Made with gratitude, warmth, and a little bit of magic... ❤️
+
+</div>
+
+<script>
+
+/* ===================================
+        TYPEWRITER LINES
+=================================== */
+
+const lines=[
+
+"Every beautiful friendship deserves a beautiful ending...",
+
+"Thank you for every conversation...",
+
+"Thank you for every smile...",
+
+"Thank you for every memory...",
+
+"Happy Three Beautiful Months of Friendship ❤️"
+
+];
+
+let line=0;
+
+let character=0;
+
+const typing=document.getElementById("typing");
+
+/* ===================================
+        COUNTERS
+=================================== */
+
+const monthCounter=document.getElementById("monthCounter");
+
+const dayCounter=document.getElementById("dayCounter");
+
+/* ===================================
+        WISHES
+=================================== */
+
+const wishes=[
+
+"🌸 May your smile always stay this beautiful.",
+
+"☀️ May every difficult day be followed by brighter ones.",
+
+"💖 May you always find reasons to smile.",
+
+"✨ Stay exactly the amazing person you are.",
+
+"❤️ Here's to many more beautiful memories together."
+
+];
+
+let wishIndex=0;
+
+const wishText=document.getElementById("wishText");
+
+const restartBtn=document.getElementById("restartBtn");
+
+/* ===========================================
+        TYPEWRITER EFFECT
+=========================================== */
+
+function typeWriter(){
+
+    if(line >= lines.length){
+
+        return;
+
+    }
+
+    if(character < lines[line].length){
+
+        typing.innerHTML += lines[line].charAt(character);
+
+        character++;
+
+        setTimeout(typeWriter,45);
+
+    }
+
+    else{
+
+        typing.innerHTML += "<br><br>";
+
+        line++;
+
+        character=0;
+
+        setTimeout(typeWriter,800);
+
+    }
+
+}
+
+setTimeout(typeWriter,1000);
+
+
+/* ===========================================
+        MONTH COUNTER
+=========================================== */
+
+let month=0;
+
+const monthAnimation=setInterval(function(){
+
+    month++;
+
+    monthCounter.innerHTML=month;
+
+    if(month>=3){
+
+        clearInterval(monthAnimation);
+
+    }
+
+},700);
+
+
+/* ===========================================
+        DAY COUNTER
+=========================================== */
+
+let day=0;
+
+const dayAnimation=setInterval(function(){
+
+    day++;
+
+    dayCounter.innerHTML=day;
+
+    if(day>=90){
+
+        clearInterval(dayAnimation);
+
+    }
+
+},35);
+
+
+/* ===========================================
+        CHANGE WISHES
+=========================================== */
+
+function changeWish(){
+
+    wishText.style.opacity="0";
+
+    wishText.style.transform="translateY(20px)";
+
+    setTimeout(function(){
+
+        wishIndex++;
+
+        if(wishIndex>=wishes.length){
+
+            wishIndex=0;
+
+        }
+
+        wishText.innerHTML=wishes[wishIndex];
+
+        wishText.style.opacity="1";
+
+        wishText.style.transform="translateY(0px)";
+
+    },500);
+
+}
+
+setInterval(changeWish,5000);
+
+
+/* ===========================================
+        SHOW RESTART BUTTON
+=========================================== */
+
+setTimeout(function(){
+
+    restartBtn.classList.add("show");
+
+},28000);
+
+
+/* ===========================================
+        RESTART JOURNEY
+=========================================== */
+
+restartBtn.onclick=function(){
+
+    document.body.style.transition="1.5s";
+
+    document.body.style.opacity="0";
+
+    document.body.style.filter="blur(10px)";
+
+    setTimeout(function(){
+
+        window.location.href="index.html";
+
+    },1500);
+
+}
+
+/* ===========================================
+        CREATE TWINKLING STARS
+=========================================== */
+
+const stars = document.getElementById("stars");
+
+for(let i=0;i<180;i++){
+
+    const star=document.createElement("div");
+
+    star.className="star";
+
+    star.style.left=Math.random()*100+"vw";
+    star.style.top=Math.random()*100+"vh";
+
+    star.style.animationDelay=Math.random()*5+"s";
+
+    star.style.opacity=Math.random();
+
+    stars.appendChild(star);
+
+}
+
+/* ===========================================
+        SHOOTING STARS
+=========================================== */
+
+function createShootingStar(){
+
+    const shooting=document.createElement("div");
+
+    shooting.className="shooting";
+
+    shooting.style.left=(-200)+"px";
+    shooting.style.top=Math.random()*40+"vh";
+
+    document.body.appendChild(shooting);
+
+    setTimeout(()=>{
+
+        shooting.remove();
+
+    },4000);
+
+}
+
+setInterval(createShootingStar,4500);
+
+
+/* ===========================================
+        FLOATING HEARTS
+=========================================== */
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+
+    const hearts=[
+    "❤️",
+    "💖",
+    "💕",
+    "💗",
+    "💞",
+    "💝"
+    ];
+
+    heart.innerHTML=
+    hearts[Math.floor(Math.random()*hearts.length)];
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.animationDuration=
+    (6+Math.random()*5)+"s";
+
+    heart.style.fontSize=
+    (18+Math.random()*20)+"px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+
+        heart.remove();
+
+    },11000);
+
+}
+
+setInterval(createHeart,600);
+
+
+/* ===========================================
+        FALLING PETALS
+=========================================== */
+
+function createPetal(){
+
+    const petal=document.createElement("div");
+
+    petal.className="petal";
+
+    petal.innerHTML="🌸";
+
+    petal.style.left=Math.random()*100+"vw";
+
+    petal.style.animationDuration=
+    (8+Math.random()*5)+"s";
+
+    petal.style.fontSize=
+    (16+Math.random()*12)+"px";
+
+    document.body.appendChild(petal);
+
+    setTimeout(()=>{
+
+        petal.remove();
+
+    },13000);
+
+}
+
+setInterval(createPetal,900);
+
+
+/* ===========================================
+        HEART BURST ON CLICK
+=========================================== */
+
+document.addEventListener("click",function(e){
+
+    for(let i=0;i<12;i++){
+
+        const burst=document.createElement("div");
+
+        burst.innerHTML="💖";
+
+        burst.style.position="absolute";
+
+        burst.style.left=e.pageX+"px";
+        burst.style.top=e.pageY+"px";
+
+        burst.style.fontSize="20px";
+
+        burst.style.pointerEvents="none";
+
+        burst.style.transition="1s";
+
+        document.body.appendChild(burst);
+
+        const x=(Math.random()-0.5)*250;
+        const y=(Math.random()-0.5)*250;
+
+        setTimeout(()=>{
+
+            burst.style.transform=
+            `translate(${x}px,${y}px) scale(0)`;
+
+            burst.style.opacity=0;
+
+        },20);
+
+        setTimeout(()=>{
+
+            burst.remove();
+
+        },1000);
+
+    }
+
+});
+
+
+/* ===========================================
+        MOUSE SPARKLES
+=========================================== */
+
+document.addEventListener("mousemove",function(e){
+
+    if(Math.random()>0.95){
+
+        const spark=document.createElement("div");
+
+        spark.innerHTML="✨";
+
+        spark.style.position="absolute";
+
+        spark.style.left=e.pageX+"px";
+        spark.style.top=e.pageY+"px";
+
+        spark.style.fontSize="16px";
+
+        spark.style.pointerEvents="none";
+
+        spark.style.transition="1.2s";
+
+        document.body.appendChild(spark);
+
+        setTimeout(()=>{
+
+            spark.style.transform="translateY(-35px)";
+            spark.style.opacity=0;
+
+        },20);
+
+        setTimeout(()=>{
+
+            spark.remove();
+
+        },1200);
+
+    }
+
+});
+
+
+/* ===========================================
+        GRAND FINALE
+=========================================== */
+
+setTimeout(function(){
+
+    const finale=document.createElement("div");
+
+    finale.style.position="fixed";
+    finale.style.inset="0";
+
+    finale.style.display="flex";
+    finale.style.justifyContent="center";
+    finale.style.alignItems="center";
+    finale.style.flexDirection="column";
+
+    finale.style.background="rgba(0,0,0,.55)";
+    finale.style.backdropFilter="blur(6px)";
+
+    finale.style.zIndex="999";
+
+    finale.innerHTML=`
+
+    <h1 style="font-family:Pacifico,cursive;
+               color:white;
+               font-size:55px;
+               margin-bottom:20px;">
+
+        ❤️ Thank You ❤️
+
+    </h1>
+
+    <p style="font-size:26px;
+          color:white;
+          text-align:center;
+          line-height:1.8;
+          max-width:700px;">
+
+        Thank you for making these three months
+        full of laughter,
+        beautiful conversations,
+        and memories I'll always cherish.
+
+        <br><br>
+
+        🌸 Here's to many more beautiful memories. 🌸
+
+        <br><br>
+
+        <span style="font-size:20px;color:#ffd6e7;">
+
+            P.S. If you're smiling right now...
+            then this little surprise did exactly
+            what I hoped it would. 😊
+
+        </span>
+
+    </p>
+
+    `;
+
+    document.body.appendChild(finale);
+
+},33000);
+
+
+/* ===========================================
+        KEYBOARD SHORTCUT
+=========================================== */
+
+document.addEventListener("keydown",function(e){
+
+    if(e.code==="Enter"){
+
+        restartBtn.click();
+
+    }
+
+});
+
+</script>
+
+</body>
+
+</html>

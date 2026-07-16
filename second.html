@@ -1,137 +1,835 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <title>For Yusra 💖</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&family=Pacifico&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Poppins', sans-serif;
-        }
+<title>Three Beautiful Chapters ❤️</title>
 
-        body {
-            min-height: 100vh;
-            background: url('./roses_bg.jpg') no-repeat center center;
-            background-size: cover;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-        }
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap"
+rel="stylesheet">
 
-        .overlay {
-            position: fixed;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.35);
-            backdrop-filter: blur(4px);
-            z-index: 1;
-        }
+<style>
 
-        .container {
-            position: relative;
-            z-index: 2;
-            max-width: 700px;
-            background: rgba(255, 255, 255, 0.15);
-            padding: 40px;
-            border-radius: 25px;
-            backdrop-filter: blur(12px);
-            box-shadow: 0 10px 40px rgba(0,0,0,0.4);
-            color: white;
-        }
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
 
-        h1 {
-            font-family: 'Pacifico', cursive;
-            font-size: 2.5rem;
-            margin-bottom: 20px;
-            text-align: center;
-            text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
-        }
+body{
 
-        p {
-            font-size: 1rem;
-            line-height: 1.8;
-            margin-bottom: 15px;
-            text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
-        }
+height:100vh;
+overflow:hidden;
+position:relative;
 
-        .btn-container {
-            text-align: center;
-            margin-top: 25px;
-        }
+background:url("roses_bg.jpg") center center/cover no-repeat;
 
-        button {
-            padding: 12px 30px;
-            border: none;
-            border-radius: 30px;
-            background: linear-gradient(135deg, #ff4d88, #ff85a2);
-            color: white;
-            font-size: 1rem;
-            cursor: pointer;
-            transition: 0.3s ease;
-            box-shadow: 0 5px 20px rgba(255, 105, 180, 0.6);
-        }
+display:flex;
+align-items:center;
+justify-content:center;
 
-        button:hover {
-            transform: scale(1.08);
-        }
-    </style>
+}
+
+/* Overlay */
+
+.overlay{
+
+position:absolute;
+inset:0;
+
+background:rgba(0,0,0,.45);
+
+backdrop-filter:blur(5px);
+
+}
+
+/* Stars */
+
+.stars{
+
+position:absolute;
+width:100%;
+height:100%;
+overflow:hidden;
+
+}
+
+.star{
+
+position:absolute;
+
+width:3px;
+height:3px;
+
+background:white;
+
+border-radius:50%;
+
+animation:twinkle 3s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.3;
+
+transform:scale(.5);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(1.8);
+
+}
+
+}
+
+/* Hearts */
+
+.heart{
+
+position:absolute;
+
+bottom:-40px;
+
+font-size:22px;
+
+animation:heartFloat linear forwards;
+
+}
+
+@keyframes heartFloat{
+
+from{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+to{
+
+transform:translateY(-120vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* Petals */
+
+.petal{
+
+position:absolute;
+
+top:-30px;
+
+font-size:18px;
+
+animation:petalFall linear forwards;
+
+}
+
+@keyframes petalFall{
+
+from{
+
+transform:translateY(0) rotate(0deg);
+
+}
+
+to{
+
+transform:
+
+translateY(120vh)
+
+translateX(120px)
+
+rotate(720deg);
+
+}
+
+}
+
+/* Main Card */
+
+.container{
+
+position:relative;
+
+width:800px;
+
+max-width:92%;
+
+padding:55px;
+
+border-radius:35px;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.25);
+
+box-shadow:
+
+0 15px 45px rgba(0,0,0,.45);
+
+z-index:5;
+
+text-align:center;
+
+}
+
+.small{
+
+color:#ffd6e6;
+
+letter-spacing:3px;
+
+margin-bottom:15px;
+
+}
+
+h1{
+
+font-family:'Pacifico',cursive;
+
+font-size:48px;
+
+color:white;
+
+margin-bottom:35px;
+
+text-shadow:0 0 20px rgba(255,255,255,.5);
+
+}
+
+/* Chapter Cards */
+
+.chapter{
+
+display:none;
+
+animation:fadeCard 1s ease;
+
+}
+
+.chapter.active{
+
+display:block;
+
+}
+
+@keyframes fadeCard{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.chapterTitle{
+
+font-size:32px;
+
+color:#ffdce8;
+
+margin-bottom:25px;
+
+font-weight:600;
+
+}
+
+.chapterText{
+
+font-size:22px;
+
+line-height:45px;
+
+color:white;
+
+font-weight:300;
+
+min-height:250px;
+
+}
+
+/* Progress */
+
+.progress{
+
+display:flex;
+
+justify-content:center;
+
+gap:18px;
+
+margin-top:25px;
+
+}
+
+.dot{
+
+width:16px;
+height:16px;
+
+border-radius:50%;
+
+background:white;
+
+opacity:.3;
+
+transition:.5s;
+
+}
+
+.dot.active{
+
+opacity:1;
+
+background:#ff80ab;
+
+box-shadow:0 0 15px hotpink;
+
+}
+
+/* Button */
+
+button{
+
+margin-top:40px;
+
+padding:16px 42px;
+
+border:none;
+
+border-radius:40px;
+
+font-size:18px;
+
+cursor:pointer;
+
+color:white;
+
+font-weight:600;
+
+background:linear-gradient(
+45deg,
+#ff7eb3,
+#ff4d88,
+#ff9ab8);
+
+background-size:300%;
+
+animation:glow 5s infinite;
+
+display:none;
+
+}
+
+button.show{
+
+display:inline-block;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+@keyframes glow{
+
+from{
+
+background-position:left;
+
+}
+
+to{
+
+background-position:right;
+
+}
+
+}
+
+.footer{
+
+position:absolute;
+
+bottom:30px;
+
+width:100%;
+
+text-align:center;
+
+color:white;
+
+letter-spacing:2px;
+
+font-size:14px;
+
+opacity:.85;
+
+}
+
+</style>
+
 </head>
 
 <body>
 
 <div class="overlay"></div>
 
+<div class="stars" id="stars"></div>
+
 <div class="container">
-    <h1>Dear Yusra Ahmed 💖</h1>
 
-    <p>
-        Thank you for choosing me as your friend and for trusting me. It truly means more to me than I can put into words.
-    </p>
+<div class="small">
 
-    <p>
-        You have such a pure and kind heart — the way you respect people, the way you care, and even the way you treat animals shows how beautiful you are from within.
-    </p>
+✨ Chapter by Chapter ✨
 
-    <p>
-        And honestly, it doesn’t stop there… you are just as beautiful on the outside. Your smile and your eyes have a charm that’s impossible to ignore.
-    </p>
+</div>
 
-    <p>
-        I feel really grateful that life brought you into mine. Even in such a short time, there’s a connection I’ve never felt before. It’s strange in the best way — like I’ve known you for ages.
-    </p>
+<h1>
 
-    <p>
-        I promise I’ll always try my best to be there for you and to bring a smile to your face. Because seeing you happy genuinely makes me happy.
-    </p>
+Three Beautiful Chapters ❤️
 
-    <p>
-        And honestly, there’s something special about your smile — it gives me that same feeling like in the movie <b>Kick</b>, that “Isme Kick hai” moment. Seeing you happy gives me that same kind of happiness.
-    </p>
+</h1>
 
-    <p>
-        There’s this line — “Hai koi pichle janam ka wasta”… and honestly, it feels true when it comes to you.
-    </p>
+<!-- CHAPTER 1 -->
 
-    <p>
-        Thank you once again for trusting me and letting me be a part of your life. 💕
-    </p>
+<div class="chapter active">
 
-    <div class="btn-container">
-        <button onclick="nextPage()">Next 🌸</button>
-    </div>
+<div class="chapterTitle">
+
+🌸 Chapter One
+
+</div>
+
+<div class="chapterText">
+
+Three months ago...
+
+<br><br>
+
+We were simply two strangers.
+
+<br>
+
+One random conversation.
+
+<br>
+
+No expectations.
+
+<br>
+
+No idea where life would take us.
+
+<br><br>
+
+Yet somehow...
+
+here we are today.
+
+❤️
+
+</div>
+
+</div>
+
+<!-- CHAPTER 2 -->
+
+<div class="chapter">
+
+<div class="chapterTitle">
+
+💖 Chapter Two
+
+</div>
+
+<div class="chapterText">
+
+Things I truly appreciate about you...
+
+<br><br>
+
+❤️ Your kindness
+
+<br>
+
+🌸 Your patience
+
+<br>
+
+✨ Your caring nature
+
+<br>
+
+😊 Your smile
+
+<br>
+
+🐾 The way you love animals
+
+<br>
+
+🌼 The comfort you bring
+
+</div>
+
+</div>
+
+<!-- CHAPTER 3 -->
+
+<div class="chapter">
+
+<div class="chapterTitle">
+
+☀️ Chapter Three
+
+</div>
+
+<div class="chapterText">
+
+These three months
+have given me...
+
+<br><br>
+
+Countless smiles.
+
+<br>
+
+Wonderful conversations.
+
+<br>
+
+Beautiful memories.
+
+<br>
+
+A friendship I genuinely treasure.
+
+<br><br>
+
+Thank you...
+
+for simply being YOU.
+
+💖
+
+</div>
+
+</div>
+
+<div class="progress">
+
+<div class="dot active"></div>
+
+<div class="dot"></div>
+
+<div class="dot"></div>
+
+</div>
+
+<button id="continueBtn">
+
+Continue Our Story →
+
+</button>
+
+</div>
+
+<div class="footer">
+
+Distance introduced us...
+Friendship kept us together.
+
 </div>
 
 <script>
-    function nextPage() {
-        window.location.href = "third.html";
+
+const chapters=document.querySelectorAll(".chapter");
+
+const dots=document.querySelectorAll(".dot");
+
+const btn=document.getElementById("continueBtn");
+
+let current=0;
+
+/* ===========================================
+        AUTO CHAPTER TRANSITION
+=========================================== */
+
+function showChapter(index){
+
+    chapters.forEach((chapter,i)=>{
+
+        chapter.classList.remove("active");
+        dots[i].classList.remove("active");
+
+        if(i===index){
+
+            chapter.classList.add("active");
+            dots[i].classList.add("active");
+
+        }
+
+    });
+
+}
+
+function nextChapter(){
+
+    current++;
+
+    if(current<chapters.length){
+
+        showChapter(current);
+
     }
+
+    else{
+
+        btn.classList.add("show");
+
+        clearInterval(slideshow);
+
+    }
+
+}
+
+const slideshow=setInterval(nextChapter,6000);
+
+/* ===========================================
+        CONTINUE BUTTON
+=========================================== */
+
+btn.onclick=function(){
+
+    document.body.style.transition="1.5s";
+
+    document.body.style.opacity="0";
+
+    document.body.style.filter="blur(8px)";
+
+    setTimeout(function(){
+
+        window.location.href="third.html";
+
+    },1500);
+
+}
+
+/* ===========================================
+        CREATE STARS
+=========================================== */
+
+const stars=document.getElementById("stars");
+
+for(let i=0;i<120;i++){
+
+    const star=document.createElement("div");
+
+    star.className="star";
+
+    star.style.left=Math.random()*100+"vw";
+
+    star.style.top=Math.random()*100+"vh";
+
+    star.style.animationDelay=Math.random()*4+"s";
+
+    star.style.opacity=Math.random();
+
+    stars.appendChild(star);
+
+}
+
+/* ===========================================
+        FLOATING HEARTS
+=========================================== */
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+
+    const emojis=["❤️","💖","💕","💗"];
+
+    heart.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.animationDuration=(6+Math.random()*4)+"s";
+
+    heart.style.fontSize=(18+Math.random()*16)+"px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+
+        heart.remove();
+
+    },10000);
+
+}
+
+setInterval(createHeart,700);
+
+/* ===========================================
+        FALLING PETALS
+=========================================== */
+
+function createPetal(){
+
+    const petal=document.createElement("div");
+
+    petal.className="petal";
+
+    petal.innerHTML="🌸";
+
+    petal.style.left=Math.random()*100+"vw";
+
+    petal.style.animationDuration=(8+Math.random()*5)+"s";
+
+    petal.style.fontSize=(18+Math.random()*12)+"px";
+
+    document.body.appendChild(petal);
+
+    setTimeout(()=>{
+
+        petal.remove();
+
+    },13000);
+
+}
+
+setInterval(createPetal,900);
+
+/* ===========================================
+        HEART BURST ON CLICK
+=========================================== */
+
+document.addEventListener("click",function(e){
+
+    for(let i=0;i<10;i++){
+
+        const h=document.createElement("div");
+
+        h.innerHTML="💖";
+
+        h.style.position="absolute";
+
+        h.style.left=e.pageX+"px";
+
+        h.style.top=e.pageY+"px";
+
+        h.style.fontSize="18px";
+
+        h.style.pointerEvents="none";
+
+        h.style.transition="1s";
+
+        document.body.appendChild(h);
+
+        const x=(Math.random()-0.5)*220;
+
+        const y=(Math.random()-0.5)*220;
+
+        setTimeout(()=>{
+
+            h.style.transform=`translate(${x}px,${y}px) scale(0)`;
+
+            h.style.opacity=0;
+
+        },20);
+
+        setTimeout(()=>{
+
+            h.remove();
+
+        },1000);
+
+    }
+
+});
+
+/* ===========================================
+        MOUSE SPARKLES
+=========================================== */
+
+document.addEventListener("mousemove",function(e){
+
+    if(Math.random()>0.95){
+
+        const spark=document.createElement("div");
+
+        spark.innerHTML="✨";
+
+        spark.style.position="absolute";
+
+        spark.style.left=e.pageX+"px";
+
+        spark.style.top=e.pageY+"px";
+
+        spark.style.pointerEvents="none";
+
+        spark.style.transition="1.2s";
+
+        spark.style.fontSize="16px";
+
+        document.body.appendChild(spark);
+
+        setTimeout(()=>{
+
+            spark.style.transform="translateY(-35px)";
+
+            spark.style.opacity=0;
+
+        },20);
+
+        setTimeout(()=>{
+
+            spark.remove();
+
+        },1200);
+
+    }
+
+});
+
 </script>
 
 </body>
+
 </html>
